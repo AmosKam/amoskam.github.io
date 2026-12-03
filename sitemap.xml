@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://amos-kaminski.com/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://amos-kaminski.com/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <image:image><image:loc>https://amos-kaminski.com/amos-kaminski.jpg</image:loc></image:image>
+  </url>
   <url><loc>https://amos-kaminski.com/papers.html</loc></url>
   <url><loc>https://amos-kaminski.com/talks.html</loc></url>
   <url><loc>https://amos-kaminski.com/teaching.html</loc></url>
